@@ -1,0 +1,5 @@
+{
+  "name": "AI Chapter Refiner",
+  "description": "An intelligent tool that analyzes a story chapter to understand its context, then refines it paragraph by paragraph for enhanced clarity, flow, and impact.",
+  "requestFramePermissions": []
+}
